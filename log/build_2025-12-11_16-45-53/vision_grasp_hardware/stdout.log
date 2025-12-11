@@ -1,0 +1,19 @@
+running develop
+running egg_info
+writing vision_grasp_hardware.egg-info/PKG-INFO
+writing dependency_links to vision_grasp_hardware.egg-info/dependency_links.txt
+writing entry points to vision_grasp_hardware.egg-info/entry_points.txt
+writing requirements to vision_grasp_hardware.egg-info/requires.txt
+writing top-level names to vision_grasp_hardware.egg-info/top_level.txt
+reading manifest file 'vision_grasp_hardware.egg-info/SOURCES.txt'
+writing manifest file 'vision_grasp_hardware.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/jim/vision_grasp_project/install/vision_grasp_hardware/lib/python3.10/site-packages/vision-grasp-hardware.egg-link (link to .)
+Installing gripper_driver_node script to /home/jim/vision_grasp_project/install/vision_grasp_hardware/lib/vision_grasp_hardware
+Installing rm65_driver_node script to /home/jim/vision_grasp_project/install/vision_grasp_hardware/lib/vision_grasp_hardware
+
+Installed /home/jim/vision_grasp_project/build/vision_grasp_hardware
+running symlink_data
+symbolically linking /home/jim/vision_grasp_project/build/vision_grasp_hardware/resource/vision_grasp_hardware -> /home/jim/vision_grasp_project/install/vision_grasp_hardware/share/ament_index/resource_index/packages
+symbolically linking /home/jim/vision_grasp_project/build/vision_grasp_hardware/package.xml -> /home/jim/vision_grasp_project/install/vision_grasp_hardware/share/vision_grasp_hardware
+creating /home/jim/vision_grasp_project/install/vision_grasp_hardware/share/vision_grasp_hardware/launch

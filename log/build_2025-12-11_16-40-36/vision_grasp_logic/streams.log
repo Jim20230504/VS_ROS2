@@ -1,0 +1,30 @@
+[0.991s] Invoking command in '/home/jim/vision_grasp_project/src/vision_grasp_logic': PYTHONPATH=/home/jim/vision_grasp_project/build/vision_grasp_logic/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jim/vision_grasp_project/install/vision_grasp_logic/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/vision_grasp_logic build --build-base /home/jim/vision_grasp_project/build/vision_grasp_logic/build install --record /home/jim/vision_grasp_project/build/vision_grasp_logic/install.log --single-version-externally-managed install_data
+[1.161s] running egg_info
+[1.161s] writing ../../build/vision_grasp_logic/vision_grasp_logic.egg-info/PKG-INFO
+[1.161s] writing dependency_links to ../../build/vision_grasp_logic/vision_grasp_logic.egg-info/dependency_links.txt
+[1.161s] writing entry points to ../../build/vision_grasp_logic/vision_grasp_logic.egg-info/entry_points.txt
+[1.162s] writing requirements to ../../build/vision_grasp_logic/vision_grasp_logic.egg-info/requires.txt
+[1.162s] writing top-level names to ../../build/vision_grasp_logic/vision_grasp_logic.egg-info/top_level.txt
+[1.163s] reading manifest file '../../build/vision_grasp_logic/vision_grasp_logic.egg-info/SOURCES.txt'
+[1.163s] writing manifest file '../../build/vision_grasp_logic/vision_grasp_logic.egg-info/SOURCES.txt'
+[1.163s] running build
+[1.163s] running build_py
+[1.164s] copying vision_grasp_logic/behaviors.py -> /home/jim/vision_grasp_project/build/vision_grasp_logic/build/lib/vision_grasp_logic
+[1.164s] copying vision_grasp_logic/moveit_client.py -> /home/jim/vision_grasp_project/build/vision_grasp_logic/build/lib/vision_grasp_logic
+[1.164s] copying vision_grasp_logic/main_tree.py -> /home/jim/vision_grasp_project/build/vision_grasp_logic/build/lib/vision_grasp_logic
+[1.164s] running install
+[1.164s] running install_lib
+[1.165s] copying /home/jim/vision_grasp_project/build/vision_grasp_logic/build/lib/vision_grasp_logic/behaviors.py -> /home/jim/vision_grasp_project/install/vision_grasp_logic/lib/python3.10/site-packages/vision_grasp_logic
+[1.165s] copying /home/jim/vision_grasp_project/build/vision_grasp_logic/build/lib/vision_grasp_logic/moveit_client.py -> /home/jim/vision_grasp_project/install/vision_grasp_logic/lib/python3.10/site-packages/vision_grasp_logic
+[1.165s] copying /home/jim/vision_grasp_project/build/vision_grasp_logic/build/lib/vision_grasp_logic/main_tree.py -> /home/jim/vision_grasp_project/install/vision_grasp_logic/lib/python3.10/site-packages/vision_grasp_logic
+[1.165s] byte-compiling /home/jim/vision_grasp_project/install/vision_grasp_logic/lib/python3.10/site-packages/vision_grasp_logic/behaviors.py to behaviors.cpython-310.pyc
+[1.166s] byte-compiling /home/jim/vision_grasp_project/install/vision_grasp_logic/lib/python3.10/site-packages/vision_grasp_logic/moveit_client.py to moveit_client.cpython-310.pyc
+[1.167s] byte-compiling /home/jim/vision_grasp_project/install/vision_grasp_logic/lib/python3.10/site-packages/vision_grasp_logic/main_tree.py to main_tree.cpython-310.pyc
+[1.167s] running install_data
+[1.167s] running install_egg_info
+[1.167s] removing '/home/jim/vision_grasp_project/install/vision_grasp_logic/lib/python3.10/site-packages/vision_grasp_logic-0.0.0-py3.10.egg-info' (and everything under it)
+[1.167s] Copying ../../build/vision_grasp_logic/vision_grasp_logic.egg-info to /home/jim/vision_grasp_project/install/vision_grasp_logic/lib/python3.10/site-packages/vision_grasp_logic-0.0.0-py3.10.egg-info
+[1.168s] running install_scripts
+[1.181s] Installing main_tree script to /home/jim/vision_grasp_project/install/vision_grasp_logic/lib/vision_grasp_logic
+[1.181s] writing list of installed files to '/home/jim/vision_grasp_project/build/vision_grasp_logic/install.log'
+[1.211s] Invoked command in '/home/jim/vision_grasp_project/src/vision_grasp_logic' returned '0': PYTHONPATH=/home/jim/vision_grasp_project/build/vision_grasp_logic/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jim/vision_grasp_project/install/vision_grasp_logic/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/vision_grasp_logic build --build-base /home/jim/vision_grasp_project/build/vision_grasp_logic/build install --record /home/jim/vision_grasp_project/build/vision_grasp_logic/install.log --single-version-externally-managed install_data

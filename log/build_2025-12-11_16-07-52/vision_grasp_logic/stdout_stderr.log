@@ -1,0 +1,37 @@
+running egg_info
+creating ../../build/vision_grasp_logic/vision_grasp_logic.egg-info
+writing ../../build/vision_grasp_logic/vision_grasp_logic.egg-info/PKG-INFO
+writing dependency_links to ../../build/vision_grasp_logic/vision_grasp_logic.egg-info/dependency_links.txt
+writing entry points to ../../build/vision_grasp_logic/vision_grasp_logic.egg-info/entry_points.txt
+writing requirements to ../../build/vision_grasp_logic/vision_grasp_logic.egg-info/requires.txt
+writing top-level names to ../../build/vision_grasp_logic/vision_grasp_logic.egg-info/top_level.txt
+writing manifest file '../../build/vision_grasp_logic/vision_grasp_logic.egg-info/SOURCES.txt'
+reading manifest file '../../build/vision_grasp_logic/vision_grasp_logic.egg-info/SOURCES.txt'
+writing manifest file '../../build/vision_grasp_logic/vision_grasp_logic.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/jim/vision_grasp_project/build/vision_grasp_logic/build
+creating /home/jim/vision_grasp_project/build/vision_grasp_logic/build/lib
+creating /home/jim/vision_grasp_project/build/vision_grasp_logic/build/lib/vision_grasp_logic
+copying vision_grasp_logic/grasp_fsm_node.py -> /home/jim/vision_grasp_project/build/vision_grasp_logic/build/lib/vision_grasp_logic
+copying vision_grasp_logic/behavior_tree.py -> /home/jim/vision_grasp_project/build/vision_grasp_logic/build/lib/vision_grasp_logic
+copying vision_grasp_logic/__init__.py -> /home/jim/vision_grasp_project/build/vision_grasp_logic/build/lib/vision_grasp_logic
+running install
+running install_lib
+creating /home/jim/vision_grasp_project/install/vision_grasp_logic/lib/python3.10/site-packages/vision_grasp_logic
+copying /home/jim/vision_grasp_project/build/vision_grasp_logic/build/lib/vision_grasp_logic/grasp_fsm_node.py -> /home/jim/vision_grasp_project/install/vision_grasp_logic/lib/python3.10/site-packages/vision_grasp_logic
+copying /home/jim/vision_grasp_project/build/vision_grasp_logic/build/lib/vision_grasp_logic/behavior_tree.py -> /home/jim/vision_grasp_project/install/vision_grasp_logic/lib/python3.10/site-packages/vision_grasp_logic
+copying /home/jim/vision_grasp_project/build/vision_grasp_logic/build/lib/vision_grasp_logic/__init__.py -> /home/jim/vision_grasp_project/install/vision_grasp_logic/lib/python3.10/site-packages/vision_grasp_logic
+byte-compiling /home/jim/vision_grasp_project/install/vision_grasp_logic/lib/python3.10/site-packages/vision_grasp_logic/grasp_fsm_node.py to grasp_fsm_node.cpython-310.pyc
+byte-compiling /home/jim/vision_grasp_project/install/vision_grasp_logic/lib/python3.10/site-packages/vision_grasp_logic/behavior_tree.py to behavior_tree.cpython-310.pyc
+byte-compiling /home/jim/vision_grasp_project/install/vision_grasp_logic/lib/python3.10/site-packages/vision_grasp_logic/__init__.py to __init__.cpython-310.pyc
+running install_data
+creating /home/jim/vision_grasp_project/install/vision_grasp_logic/share/ament_index
+creating /home/jim/vision_grasp_project/install/vision_grasp_logic/share/ament_index/resource_index
+creating /home/jim/vision_grasp_project/install/vision_grasp_logic/share/ament_index/resource_index/packages
+copying resource/vision_grasp_logic -> /home/jim/vision_grasp_project/install/vision_grasp_logic/share/ament_index/resource_index/packages
+copying package.xml -> /home/jim/vision_grasp_project/install/vision_grasp_logic/share/vision_grasp_logic
+running install_egg_info
+Copying ../../build/vision_grasp_logic/vision_grasp_logic.egg-info to /home/jim/vision_grasp_project/install/vision_grasp_logic/lib/python3.10/site-packages/vision_grasp_logic-0.0.0-py3.10.egg-info
+running install_scripts
+writing list of installed files to '/home/jim/vision_grasp_project/build/vision_grasp_logic/install.log'

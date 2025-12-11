@@ -1,0 +1,28 @@
+running egg_info
+writing ../../build/vision_grasp_logic/vision_grasp_logic.egg-info/PKG-INFO
+writing dependency_links to ../../build/vision_grasp_logic/vision_grasp_logic.egg-info/dependency_links.txt
+writing entry points to ../../build/vision_grasp_logic/vision_grasp_logic.egg-info/entry_points.txt
+writing requirements to ../../build/vision_grasp_logic/vision_grasp_logic.egg-info/requires.txt
+writing top-level names to ../../build/vision_grasp_logic/vision_grasp_logic.egg-info/top_level.txt
+reading manifest file '../../build/vision_grasp_logic/vision_grasp_logic.egg-info/SOURCES.txt'
+writing manifest file '../../build/vision_grasp_logic/vision_grasp_logic.egg-info/SOURCES.txt'
+running build
+running build_py
+copying vision_grasp_logic/behaviors.py -> /home/jim/vision_grasp_project/build/vision_grasp_logic/build/lib/vision_grasp_logic
+copying vision_grasp_logic/moveit_client.py -> /home/jim/vision_grasp_project/build/vision_grasp_logic/build/lib/vision_grasp_logic
+copying vision_grasp_logic/main_tree.py -> /home/jim/vision_grasp_project/build/vision_grasp_logic/build/lib/vision_grasp_logic
+running install
+running install_lib
+copying /home/jim/vision_grasp_project/build/vision_grasp_logic/build/lib/vision_grasp_logic/behaviors.py -> /home/jim/vision_grasp_project/install/vision_grasp_logic/lib/python3.10/site-packages/vision_grasp_logic
+copying /home/jim/vision_grasp_project/build/vision_grasp_logic/build/lib/vision_grasp_logic/moveit_client.py -> /home/jim/vision_grasp_project/install/vision_grasp_logic/lib/python3.10/site-packages/vision_grasp_logic
+copying /home/jim/vision_grasp_project/build/vision_grasp_logic/build/lib/vision_grasp_logic/main_tree.py -> /home/jim/vision_grasp_project/install/vision_grasp_logic/lib/python3.10/site-packages/vision_grasp_logic
+byte-compiling /home/jim/vision_grasp_project/install/vision_grasp_logic/lib/python3.10/site-packages/vision_grasp_logic/behaviors.py to behaviors.cpython-310.pyc
+byte-compiling /home/jim/vision_grasp_project/install/vision_grasp_logic/lib/python3.10/site-packages/vision_grasp_logic/moveit_client.py to moveit_client.cpython-310.pyc
+byte-compiling /home/jim/vision_grasp_project/install/vision_grasp_logic/lib/python3.10/site-packages/vision_grasp_logic/main_tree.py to main_tree.cpython-310.pyc
+running install_data
+running install_egg_info
+removing '/home/jim/vision_grasp_project/install/vision_grasp_logic/lib/python3.10/site-packages/vision_grasp_logic-0.0.0-py3.10.egg-info' (and everything under it)
+Copying ../../build/vision_grasp_logic/vision_grasp_logic.egg-info to /home/jim/vision_grasp_project/install/vision_grasp_logic/lib/python3.10/site-packages/vision_grasp_logic-0.0.0-py3.10.egg-info
+running install_scripts
+Installing main_tree script to /home/jim/vision_grasp_project/install/vision_grasp_logic/lib/vision_grasp_logic
+writing list of installed files to '/home/jim/vision_grasp_project/build/vision_grasp_logic/install.log'

@@ -1,0 +1,4 @@
+[console_scripts]
+gripper_driver_node = vision_grasp_hardware.gripper_driver_node:main
+rm65_driver_node = vision_grasp_hardware.rm65_driver_node:main
+

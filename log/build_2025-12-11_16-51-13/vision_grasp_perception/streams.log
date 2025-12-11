@@ -1,0 +1,38 @@
+[0.835s] Invoking command in '/home/jim/vision_grasp_project/build/vision_grasp_perception': PYTHONPATH=/home/jim/vision_grasp_project/build/vision_grasp_perception/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jim/vision_grasp_project/install/vision_grasp_perception/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/jim/vision_grasp_project/build/vision_grasp_perception/build
+[1.020s] running develop
+[1.141s] Removing /home/jim/vision_grasp_project/install/vision_grasp_perception/lib/python3.10/site-packages/vision-grasp-perception.egg-link (link to .)
+[1.159s] Invoked command in '/home/jim/vision_grasp_project/build/vision_grasp_perception' returned '0': PYTHONPATH=/home/jim/vision_grasp_project/build/vision_grasp_perception/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jim/vision_grasp_project/install/vision_grasp_perception/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/jim/vision_grasp_project/build/vision_grasp_perception/build
+[1.160s] Invoking command in '/home/jim/vision_grasp_project/src/vision_grasp_perception': PYTHONPATH=/home/jim/vision_grasp_project/build/vision_grasp_perception/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jim/vision_grasp_project/install/vision_grasp_perception/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/vision_grasp_perception build --build-base /home/jim/vision_grasp_project/build/vision_grasp_perception/build install --record /home/jim/vision_grasp_project/build/vision_grasp_perception/install.log --single-version-externally-managed install_data --force
+[1.329s] running egg_info
+[1.330s] writing ../../build/vision_grasp_perception/vision_grasp_perception.egg-info/PKG-INFO
+[1.330s] writing dependency_links to ../../build/vision_grasp_perception/vision_grasp_perception.egg-info/dependency_links.txt
+[1.330s] writing entry points to ../../build/vision_grasp_perception/vision_grasp_perception.egg-info/entry_points.txt
+[1.330s] writing requirements to ../../build/vision_grasp_perception/vision_grasp_perception.egg-info/requires.txt
+[1.330s] writing top-level names to ../../build/vision_grasp_perception/vision_grasp_perception.egg-info/top_level.txt
+[1.331s] reading manifest file '../../build/vision_grasp_perception/vision_grasp_perception.egg-info/SOURCES.txt'
+[1.332s] writing manifest file '../../build/vision_grasp_perception/vision_grasp_perception.egg-info/SOURCES.txt'
+[1.332s] running build
+[1.332s] running build_py
+[1.332s] running install
+[1.332s] running install_lib
+[1.333s] creating /home/jim/vision_grasp_project/install/vision_grasp_perception/lib/python3.10/site-packages/vision_grasp_perception
+[1.333s] copying /home/jim/vision_grasp_project/build/vision_grasp_perception/build/lib/vision_grasp_perception/__init__.py -> /home/jim/vision_grasp_project/install/vision_grasp_perception/lib/python3.10/site-packages/vision_grasp_perception
+[1.333s] copying /home/jim/vision_grasp_project/build/vision_grasp_perception/build/lib/vision_grasp_perception/hand_eye_tf_broadcaster.py -> /home/jim/vision_grasp_project/install/vision_grasp_perception/lib/python3.10/site-packages/vision_grasp_perception
+[1.333s] copying /home/jim/vision_grasp_project/build/vision_grasp_perception/build/lib/vision_grasp_perception/camera_node.py -> /home/jim/vision_grasp_project/install/vision_grasp_perception/lib/python3.10/site-packages/vision_grasp_perception
+[1.333s] copying /home/jim/vision_grasp_project/build/vision_grasp_perception/build/lib/vision_grasp_perception/cct_detector_node.py -> /home/jim/vision_grasp_project/install/vision_grasp_perception/lib/python3.10/site-packages/vision_grasp_perception
+[1.333s] byte-compiling /home/jim/vision_grasp_project/install/vision_grasp_perception/lib/python3.10/site-packages/vision_grasp_perception/__init__.py to __init__.cpython-310.pyc
+[1.333s] byte-compiling /home/jim/vision_grasp_project/install/vision_grasp_perception/lib/python3.10/site-packages/vision_grasp_perception/hand_eye_tf_broadcaster.py to hand_eye_tf_broadcaster.cpython-310.pyc
+[1.333s] byte-compiling /home/jim/vision_grasp_project/install/vision_grasp_perception/lib/python3.10/site-packages/vision_grasp_perception/camera_node.py to camera_node.cpython-310.pyc
+[1.333s] byte-compiling /home/jim/vision_grasp_project/install/vision_grasp_perception/lib/python3.10/site-packages/vision_grasp_perception/cct_detector_node.py to cct_detector_node.cpython-310.pyc
+[1.334s] running install_data
+[1.334s] copying resource/vision_grasp_perception -> /home/jim/vision_grasp_project/install/vision_grasp_perception/share/ament_index/resource_index/packages
+[1.334s] copying package.xml -> /home/jim/vision_grasp_project/install/vision_grasp_perception/share/vision_grasp_perception
+[1.334s] copying launch/perception.launch.py -> /home/jim/vision_grasp_project/install/vision_grasp_perception/share/vision_grasp_perception/launch
+[1.334s] creating /home/jim/vision_grasp_project/install/vision_grasp_perception/share/vision_grasp_perception/config
+[1.334s] copying config/camera_params.yaml -> /home/jim/vision_grasp_project/install/vision_grasp_perception/share/vision_grasp_perception/config
+[1.334s] running install_egg_info
+[1.335s] Copying ../../build/vision_grasp_perception/vision_grasp_perception.egg-info to /home/jim/vision_grasp_project/install/vision_grasp_perception/lib/python3.10/site-packages/vision_grasp_perception-0.1.0-py3.10.egg-info
+[1.336s] running install_scripts
+[1.351s] Installing cct_service_node script to /home/jim/vision_grasp_project/install/vision_grasp_perception/lib/vision_grasp_perception
+[1.351s] writing list of installed files to '/home/jim/vision_grasp_project/build/vision_grasp_perception/install.log'
+[1.368s] Invoked command in '/home/jim/vision_grasp_project/src/vision_grasp_perception' returned '0': PYTHONPATH=/home/jim/vision_grasp_project/build/vision_grasp_perception/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jim/vision_grasp_project/install/vision_grasp_perception/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/vision_grasp_perception build --build-base /home/jim/vision_grasp_project/build/vision_grasp_perception/build install --record /home/jim/vision_grasp_project/build/vision_grasp_perception/install.log --single-version-externally-managed install_data --force

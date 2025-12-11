@@ -1,0 +1,22 @@
+[0.844s] Invoking command in '/home/jim/vision_grasp_project/src/vision_grasp_hardware': CONDA_PROMPT_MODIFIER=(base) PYTHONPATH=/home/jim/vision_grasp_project/build/vision_grasp_hardware/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jim/vision_grasp_project/install/vision_grasp_hardware/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/vision_grasp_hardware build --build-base /home/jim/vision_grasp_project/build/vision_grasp_hardware/build install --record /home/jim/vision_grasp_project/build/vision_grasp_hardware/install.log --single-version-externally-managed install_data
+[1.010s] running egg_info
+[1.011s] writing ../../build/vision_grasp_hardware/vision_grasp_hardware.egg-info/PKG-INFO
+[1.011s] writing dependency_links to ../../build/vision_grasp_hardware/vision_grasp_hardware.egg-info/dependency_links.txt
+[1.012s] writing entry points to ../../build/vision_grasp_hardware/vision_grasp_hardware.egg-info/entry_points.txt
+[1.012s] writing requirements to ../../build/vision_grasp_hardware/vision_grasp_hardware.egg-info/requires.txt
+[1.012s] writing top-level names to ../../build/vision_grasp_hardware/vision_grasp_hardware.egg-info/top_level.txt
+[1.014s] reading manifest file '../../build/vision_grasp_hardware/vision_grasp_hardware.egg-info/SOURCES.txt'
+[1.015s] writing manifest file '../../build/vision_grasp_hardware/vision_grasp_hardware.egg-info/SOURCES.txt'
+[1.015s] running build
+[1.015s] running build_py
+[1.015s] running install
+[1.016s] running install_lib
+[1.018s] running install_data
+[1.018s] running install_egg_info
+[1.020s] removing '/home/jim/vision_grasp_project/install/vision_grasp_hardware/lib/python3.10/site-packages/vision_grasp_hardware-0.1.0-py3.10.egg-info' (and everything under it)
+[1.020s] Copying ../../build/vision_grasp_hardware/vision_grasp_hardware.egg-info to /home/jim/vision_grasp_project/install/vision_grasp_hardware/lib/python3.10/site-packages/vision_grasp_hardware-0.1.0-py3.10.egg-info
+[1.021s] running install_scripts
+[1.038s] Installing gripper_driver_node script to /home/jim/vision_grasp_project/install/vision_grasp_hardware/lib/vision_grasp_hardware
+[1.038s] Installing rm65_driver_node script to /home/jim/vision_grasp_project/install/vision_grasp_hardware/lib/vision_grasp_hardware
+[1.038s] writing list of installed files to '/home/jim/vision_grasp_project/build/vision_grasp_hardware/install.log'
+[1.061s] Invoked command in '/home/jim/vision_grasp_project/src/vision_grasp_hardware' returned '0': CONDA_PROMPT_MODIFIER=(base) PYTHONPATH=/home/jim/vision_grasp_project/build/vision_grasp_hardware/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jim/vision_grasp_project/install/vision_grasp_hardware/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/vision_grasp_hardware build --build-base /home/jim/vision_grasp_project/build/vision_grasp_hardware/build install --record /home/jim/vision_grasp_project/build/vision_grasp_hardware/install.log --single-version-externally-managed install_data

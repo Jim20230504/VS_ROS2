@@ -1,0 +1,21 @@
+[0.842s] Invoking command in '/home/jim/vision_grasp_project/src/vision_grasp_logic': CONDA_PROMPT_MODIFIER=(base) PYTHONPATH=/home/jim/vision_grasp_project/build/vision_grasp_logic/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jim/vision_grasp_project/install/vision_grasp_logic/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/vision_grasp_logic build --build-base /home/jim/vision_grasp_project/build/vision_grasp_logic/build install --record /home/jim/vision_grasp_project/build/vision_grasp_logic/install.log --single-version-externally-managed install_data
+[1.001s] running egg_info
+[1.002s] writing ../../build/vision_grasp_logic/vision_grasp_logic.egg-info/PKG-INFO
+[1.002s] writing dependency_links to ../../build/vision_grasp_logic/vision_grasp_logic.egg-info/dependency_links.txt
+[1.002s] writing entry points to ../../build/vision_grasp_logic/vision_grasp_logic.egg-info/entry_points.txt
+[1.003s] writing requirements to ../../build/vision_grasp_logic/vision_grasp_logic.egg-info/requires.txt
+[1.003s] writing top-level names to ../../build/vision_grasp_logic/vision_grasp_logic.egg-info/top_level.txt
+[1.004s] reading manifest file '../../build/vision_grasp_logic/vision_grasp_logic.egg-info/SOURCES.txt'
+[1.004s] writing manifest file '../../build/vision_grasp_logic/vision_grasp_logic.egg-info/SOURCES.txt'
+[1.004s] running build
+[1.004s] running build_py
+[1.004s] running install
+[1.004s] running install_lib
+[1.005s] running install_data
+[1.005s] running install_egg_info
+[1.007s] removing '/home/jim/vision_grasp_project/install/vision_grasp_logic/lib/python3.10/site-packages/vision_grasp_logic-0.1.0-py3.10.egg-info' (and everything under it)
+[1.007s] Copying ../../build/vision_grasp_logic/vision_grasp_logic.egg-info to /home/jim/vision_grasp_project/install/vision_grasp_logic/lib/python3.10/site-packages/vision_grasp_logic-0.1.0-py3.10.egg-info
+[1.007s] running install_scripts
+[1.022s] Installing main_tree script to /home/jim/vision_grasp_project/install/vision_grasp_logic/lib/vision_grasp_logic
+[1.022s] writing list of installed files to '/home/jim/vision_grasp_project/build/vision_grasp_logic/install.log'
+[1.046s] Invoked command in '/home/jim/vision_grasp_project/src/vision_grasp_logic' returned '0': CONDA_PROMPT_MODIFIER=(base) PYTHONPATH=/home/jim/vision_grasp_project/build/vision_grasp_logic/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jim/vision_grasp_project/install/vision_grasp_logic/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/vision_grasp_logic build --build-base /home/jim/vision_grasp_project/build/vision_grasp_logic/build install --record /home/jim/vision_grasp_project/build/vision_grasp_logic/install.log --single-version-externally-managed install_data

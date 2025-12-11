@@ -1,0 +1,20 @@
+running egg_info
+writing ../../build/vision_grasp_bringup/vision_grasp_bringup.egg-info/PKG-INFO
+writing dependency_links to ../../build/vision_grasp_bringup/vision_grasp_bringup.egg-info/dependency_links.txt
+writing entry points to ../../build/vision_grasp_bringup/vision_grasp_bringup.egg-info/entry_points.txt
+writing requirements to ../../build/vision_grasp_bringup/vision_grasp_bringup.egg-info/requires.txt
+writing top-level names to ../../build/vision_grasp_bringup/vision_grasp_bringup.egg-info/top_level.txt
+reading manifest file '../../build/vision_grasp_bringup/vision_grasp_bringup.egg-info/SOURCES.txt'
+writing manifest file '../../build/vision_grasp_bringup/vision_grasp_bringup.egg-info/SOURCES.txt'
+running build
+running build_py
+running install
+running install_lib
+running install_data
+copying config/rm65.srdf -> /home/jim/vision_grasp_project/install/vision_grasp_bringup/share/vision_grasp_bringup/config
+copying config/rm65.urdf -> /home/jim/vision_grasp_project/install/vision_grasp_bringup/share/vision_grasp_bringup/config
+running install_egg_info
+removing '/home/jim/vision_grasp_project/install/vision_grasp_bringup/lib/python3.10/site-packages/vision_grasp_bringup-0.1.0-py3.10.egg-info' (and everything under it)
+Copying ../../build/vision_grasp_bringup/vision_grasp_bringup.egg-info to /home/jim/vision_grasp_project/install/vision_grasp_bringup/lib/python3.10/site-packages/vision_grasp_bringup-0.1.0-py3.10.egg-info
+running install_scripts
+writing list of installed files to '/home/jim/vision_grasp_project/build/vision_grasp_bringup/install.log'

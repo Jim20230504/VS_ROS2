@@ -1,0 +1,37 @@
+[0.862s] Invoking command in '/home/jim/vision_grasp_project/build/vision_grasp_hardware': PYTHONPATH=/home/jim/vision_grasp_project/build/vision_grasp_hardware/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jim/vision_grasp_project/install/vision_grasp_hardware/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/jim/vision_grasp_project/build/vision_grasp_hardware/build
+[1.049s] running develop
+[1.169s] Removing /home/jim/vision_grasp_project/install/vision_grasp_hardware/lib/python3.10/site-packages/vision-grasp-hardware.egg-link (link to .)
+[1.188s] Invoked command in '/home/jim/vision_grasp_project/build/vision_grasp_hardware' returned '0': PYTHONPATH=/home/jim/vision_grasp_project/build/vision_grasp_hardware/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jim/vision_grasp_project/install/vision_grasp_hardware/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/jim/vision_grasp_project/build/vision_grasp_hardware/build
+[1.190s] Invoking command in '/home/jim/vision_grasp_project/src/vision_grasp_hardware': PYTHONPATH=/home/jim/vision_grasp_project/build/vision_grasp_hardware/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jim/vision_grasp_project/install/vision_grasp_hardware/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/vision_grasp_hardware build --build-base /home/jim/vision_grasp_project/build/vision_grasp_hardware/build install --record /home/jim/vision_grasp_project/build/vision_grasp_hardware/install.log --single-version-externally-managed install_data --force
+[1.369s] running egg_info
+[1.370s] writing ../../build/vision_grasp_hardware/vision_grasp_hardware.egg-info/PKG-INFO
+[1.370s] writing dependency_links to ../../build/vision_grasp_hardware/vision_grasp_hardware.egg-info/dependency_links.txt
+[1.370s] writing entry points to ../../build/vision_grasp_hardware/vision_grasp_hardware.egg-info/entry_points.txt
+[1.370s] writing requirements to ../../build/vision_grasp_hardware/vision_grasp_hardware.egg-info/requires.txt
+[1.370s] writing top-level names to ../../build/vision_grasp_hardware/vision_grasp_hardware.egg-info/top_level.txt
+[1.371s] reading manifest file '../../build/vision_grasp_hardware/vision_grasp_hardware.egg-info/SOURCES.txt'
+[1.371s] writing manifest file '../../build/vision_grasp_hardware/vision_grasp_hardware.egg-info/SOURCES.txt'
+[1.371s] running build
+[1.371s] running build_py
+[1.372s] running install
+[1.372s] running install_lib
+[1.372s] creating /home/jim/vision_grasp_project/install/vision_grasp_hardware/lib/python3.10/site-packages/vision_grasp_hardware
+[1.372s] copying /home/jim/vision_grasp_project/build/vision_grasp_hardware/build/lib/vision_grasp_hardware/gripper_driver_node.py -> /home/jim/vision_grasp_project/install/vision_grasp_hardware/lib/python3.10/site-packages/vision_grasp_hardware
+[1.372s] copying /home/jim/vision_grasp_project/build/vision_grasp_hardware/build/lib/vision_grasp_hardware/__init__.py -> /home/jim/vision_grasp_project/install/vision_grasp_hardware/lib/python3.10/site-packages/vision_grasp_hardware
+[1.372s] copying /home/jim/vision_grasp_project/build/vision_grasp_hardware/build/lib/vision_grasp_hardware/rm65_driver_node.py -> /home/jim/vision_grasp_project/install/vision_grasp_hardware/lib/python3.10/site-packages/vision_grasp_hardware
+[1.373s] byte-compiling /home/jim/vision_grasp_project/install/vision_grasp_hardware/lib/python3.10/site-packages/vision_grasp_hardware/gripper_driver_node.py to gripper_driver_node.cpython-310.pyc
+[1.373s] byte-compiling /home/jim/vision_grasp_project/install/vision_grasp_hardware/lib/python3.10/site-packages/vision_grasp_hardware/__init__.py to __init__.cpython-310.pyc
+[1.373s] byte-compiling /home/jim/vision_grasp_project/install/vision_grasp_hardware/lib/python3.10/site-packages/vision_grasp_hardware/rm65_driver_node.py to rm65_driver_node.cpython-310.pyc
+[1.374s] running install_data
+[1.374s] copying resource/vision_grasp_hardware -> /home/jim/vision_grasp_project/install/vision_grasp_hardware/share/ament_index/resource_index/packages
+[1.374s] copying package.xml -> /home/jim/vision_grasp_project/install/vision_grasp_hardware/share/vision_grasp_hardware
+[1.374s] copying launch/hardware.launch.py -> /home/jim/vision_grasp_project/install/vision_grasp_hardware/share/vision_grasp_hardware/launch
+[1.374s] creating /home/jim/vision_grasp_project/install/vision_grasp_hardware/share/vision_grasp_hardware/config
+[1.374s] copying config/hardware_params.yaml -> /home/jim/vision_grasp_project/install/vision_grasp_hardware/share/vision_grasp_hardware/config
+[1.374s] running install_egg_info
+[1.375s] Copying ../../build/vision_grasp_hardware/vision_grasp_hardware.egg-info to /home/jim/vision_grasp_project/install/vision_grasp_hardware/lib/python3.10/site-packages/vision_grasp_hardware-0.1.0-py3.10.egg-info
+[1.376s] running install_scripts
+[1.391s] Installing gripper_driver_node script to /home/jim/vision_grasp_project/install/vision_grasp_hardware/lib/vision_grasp_hardware
+[1.391s] Installing rm65_driver_node script to /home/jim/vision_grasp_project/install/vision_grasp_hardware/lib/vision_grasp_hardware
+[1.391s] writing list of installed files to '/home/jim/vision_grasp_project/build/vision_grasp_hardware/install.log'
+[1.409s] Invoked command in '/home/jim/vision_grasp_project/src/vision_grasp_hardware' returned '0': PYTHONPATH=/home/jim/vision_grasp_project/build/vision_grasp_hardware/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jim/vision_grasp_project/install/vision_grasp_hardware/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/vision_grasp_hardware build --build-base /home/jim/vision_grasp_project/build/vision_grasp_hardware/build install --record /home/jim/vision_grasp_project/build/vision_grasp_hardware/install.log --single-version-externally-managed install_data --force

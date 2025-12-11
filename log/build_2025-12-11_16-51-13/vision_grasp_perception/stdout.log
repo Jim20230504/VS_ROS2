@@ -1,0 +1,34 @@
+running develop
+Removing /home/jim/vision_grasp_project/install/vision_grasp_perception/lib/python3.10/site-packages/vision-grasp-perception.egg-link (link to .)
+running egg_info
+writing ../../build/vision_grasp_perception/vision_grasp_perception.egg-info/PKG-INFO
+writing dependency_links to ../../build/vision_grasp_perception/vision_grasp_perception.egg-info/dependency_links.txt
+writing entry points to ../../build/vision_grasp_perception/vision_grasp_perception.egg-info/entry_points.txt
+writing requirements to ../../build/vision_grasp_perception/vision_grasp_perception.egg-info/requires.txt
+writing top-level names to ../../build/vision_grasp_perception/vision_grasp_perception.egg-info/top_level.txt
+reading manifest file '../../build/vision_grasp_perception/vision_grasp_perception.egg-info/SOURCES.txt'
+writing manifest file '../../build/vision_grasp_perception/vision_grasp_perception.egg-info/SOURCES.txt'
+running build
+running build_py
+running install
+running install_lib
+creating /home/jim/vision_grasp_project/install/vision_grasp_perception/lib/python3.10/site-packages/vision_grasp_perception
+copying /home/jim/vision_grasp_project/build/vision_grasp_perception/build/lib/vision_grasp_perception/__init__.py -> /home/jim/vision_grasp_project/install/vision_grasp_perception/lib/python3.10/site-packages/vision_grasp_perception
+copying /home/jim/vision_grasp_project/build/vision_grasp_perception/build/lib/vision_grasp_perception/hand_eye_tf_broadcaster.py -> /home/jim/vision_grasp_project/install/vision_grasp_perception/lib/python3.10/site-packages/vision_grasp_perception
+copying /home/jim/vision_grasp_project/build/vision_grasp_perception/build/lib/vision_grasp_perception/camera_node.py -> /home/jim/vision_grasp_project/install/vision_grasp_perception/lib/python3.10/site-packages/vision_grasp_perception
+copying /home/jim/vision_grasp_project/build/vision_grasp_perception/build/lib/vision_grasp_perception/cct_detector_node.py -> /home/jim/vision_grasp_project/install/vision_grasp_perception/lib/python3.10/site-packages/vision_grasp_perception
+byte-compiling /home/jim/vision_grasp_project/install/vision_grasp_perception/lib/python3.10/site-packages/vision_grasp_perception/__init__.py to __init__.cpython-310.pyc
+byte-compiling /home/jim/vision_grasp_project/install/vision_grasp_perception/lib/python3.10/site-packages/vision_grasp_perception/hand_eye_tf_broadcaster.py to hand_eye_tf_broadcaster.cpython-310.pyc
+byte-compiling /home/jim/vision_grasp_project/install/vision_grasp_perception/lib/python3.10/site-packages/vision_grasp_perception/camera_node.py to camera_node.cpython-310.pyc
+byte-compiling /home/jim/vision_grasp_project/install/vision_grasp_perception/lib/python3.10/site-packages/vision_grasp_perception/cct_detector_node.py to cct_detector_node.cpython-310.pyc
+running install_data
+copying resource/vision_grasp_perception -> /home/jim/vision_grasp_project/install/vision_grasp_perception/share/ament_index/resource_index/packages
+copying package.xml -> /home/jim/vision_grasp_project/install/vision_grasp_perception/share/vision_grasp_perception
+copying launch/perception.launch.py -> /home/jim/vision_grasp_project/install/vision_grasp_perception/share/vision_grasp_perception/launch
+creating /home/jim/vision_grasp_project/install/vision_grasp_perception/share/vision_grasp_perception/config
+copying config/camera_params.yaml -> /home/jim/vision_grasp_project/install/vision_grasp_perception/share/vision_grasp_perception/config
+running install_egg_info
+Copying ../../build/vision_grasp_perception/vision_grasp_perception.egg-info to /home/jim/vision_grasp_project/install/vision_grasp_perception/lib/python3.10/site-packages/vision_grasp_perception-0.1.0-py3.10.egg-info
+running install_scripts
+Installing cct_service_node script to /home/jim/vision_grasp_project/install/vision_grasp_perception/lib/vision_grasp_perception
+writing list of installed files to '/home/jim/vision_grasp_project/build/vision_grasp_perception/install.log'

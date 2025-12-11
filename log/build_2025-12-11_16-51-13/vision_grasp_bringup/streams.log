@@ -1,0 +1,26 @@
+[0.448s] Invoking command in '/home/jim/vision_grasp_project/src/vision_grasp_bringup': PYTHONPATH=/home/jim/vision_grasp_project/build/vision_grasp_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jim/vision_grasp_project/install/vision_grasp_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/vision_grasp_bringup build --build-base /home/jim/vision_grasp_project/build/vision_grasp_bringup/build install --record /home/jim/vision_grasp_project/build/vision_grasp_bringup/install.log --single-version-externally-managed install_data
+[0.617s] running egg_info
+[0.618s] writing ../../build/vision_grasp_bringup/vision_grasp_bringup.egg-info/PKG-INFO
+[0.618s] writing dependency_links to ../../build/vision_grasp_bringup/vision_grasp_bringup.egg-info/dependency_links.txt
+[0.618s] writing entry points to ../../build/vision_grasp_bringup/vision_grasp_bringup.egg-info/entry_points.txt
+[0.618s] writing requirements to ../../build/vision_grasp_bringup/vision_grasp_bringup.egg-info/requires.txt
+[0.618s] writing top-level names to ../../build/vision_grasp_bringup/vision_grasp_bringup.egg-info/top_level.txt
+[0.619s] reading manifest file '../../build/vision_grasp_bringup/vision_grasp_bringup.egg-info/SOURCES.txt'
+[0.619s] writing manifest file '../../build/vision_grasp_bringup/vision_grasp_bringup.egg-info/SOURCES.txt'
+[0.619s] running build
+[0.620s] running build_py
+[0.620s] running install
+[0.620s] running install_lib
+[0.621s] running install_data
+[0.621s] copying package.xml -> /home/jim/vision_grasp_project/install/vision_grasp_bringup/share/vision_grasp_bringup
+[0.621s] creating /home/jim/vision_grasp_project/install/vision_grasp_bringup/share/vision_grasp_bringup/launch
+[0.621s] copying launch/bringup.launch.py -> /home/jim/vision_grasp_project/install/vision_grasp_bringup/share/vision_grasp_bringup/launch
+[0.621s] creating /home/jim/vision_grasp_project/install/vision_grasp_bringup/share/vision_grasp_bringup/config
+[0.621s] copying config/rm65.urdf.xacro -> /home/jim/vision_grasp_project/install/vision_grasp_bringup/share/vision_grasp_bringup/config
+[0.621s] copying config/rm65.srdf -> /home/jim/vision_grasp_project/install/vision_grasp_bringup/share/vision_grasp_bringup/config
+[0.621s] copying config/moveit_controllers.yaml -> /home/jim/vision_grasp_project/install/vision_grasp_bringup/share/vision_grasp_bringup/config
+[0.621s] running install_egg_info
+[0.622s] Copying ../../build/vision_grasp_bringup/vision_grasp_bringup.egg-info to /home/jim/vision_grasp_project/install/vision_grasp_bringup/lib/python3.10/site-packages/vision_grasp_bringup-0.1.0-py3.10.egg-info
+[0.623s] running install_scripts
+[0.637s] writing list of installed files to '/home/jim/vision_grasp_project/build/vision_grasp_bringup/install.log'
+[0.653s] Invoked command in '/home/jim/vision_grasp_project/src/vision_grasp_bringup' returned '0': PYTHONPATH=/home/jim/vision_grasp_project/build/vision_grasp_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jim/vision_grasp_project/install/vision_grasp_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/vision_grasp_bringup build --build-base /home/jim/vision_grasp_project/build/vision_grasp_bringup/build install --record /home/jim/vision_grasp_project/build/vision_grasp_bringup/install.log --single-version-externally-managed install_data

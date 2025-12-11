@@ -1,0 +1,21 @@
+[0.823s] Invoking command in '/home/jim/vision_grasp_project/build/vision_grasp_hardware': PYTHONPATH=/home/jim/vision_grasp_project/build/vision_grasp_hardware/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jim/vision_grasp_project/install/vision_grasp_hardware/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/jim/vision_grasp_project/build/vision_grasp_hardware/build --no-deps symlink_data --force
+[1.003s] running develop
+[1.121s] running egg_info
+[1.121s] writing vision_grasp_hardware.egg-info/PKG-INFO
+[1.122s] writing dependency_links to vision_grasp_hardware.egg-info/dependency_links.txt
+[1.122s] writing entry points to vision_grasp_hardware.egg-info/entry_points.txt
+[1.122s] writing requirements to vision_grasp_hardware.egg-info/requires.txt
+[1.122s] writing top-level names to vision_grasp_hardware.egg-info/top_level.txt
+[1.123s] reading manifest file 'vision_grasp_hardware.egg-info/SOURCES.txt'
+[1.124s] writing manifest file 'vision_grasp_hardware.egg-info/SOURCES.txt'
+[1.125s] running build_ext
+[1.125s] Creating /home/jim/vision_grasp_project/install/vision_grasp_hardware/lib/python3.10/site-packages/vision-grasp-hardware.egg-link (link to .)
+[1.125s] Installing gripper_driver_node script to /home/jim/vision_grasp_project/install/vision_grasp_hardware/lib/vision_grasp_hardware
+[1.126s] Installing rm65_driver_node script to /home/jim/vision_grasp_project/install/vision_grasp_hardware/lib/vision_grasp_hardware
+[1.126s] 
+[1.126s] Installed /home/jim/vision_grasp_project/build/vision_grasp_hardware
+[1.126s] running symlink_data
+[1.126s] symbolically linking /home/jim/vision_grasp_project/build/vision_grasp_hardware/resource/vision_grasp_hardware -> /home/jim/vision_grasp_project/install/vision_grasp_hardware/share/ament_index/resource_index/packages
+[1.126s] symbolically linking /home/jim/vision_grasp_project/build/vision_grasp_hardware/package.xml -> /home/jim/vision_grasp_project/install/vision_grasp_hardware/share/vision_grasp_hardware
+[1.126s] creating /home/jim/vision_grasp_project/install/vision_grasp_hardware/share/vision_grasp_hardware/launch
+[1.126s] error: [Errno 2] No such file or directory: '/home/jim/vision_grasp_project/install/vision_grasp_hardware/share/vision_grasp_hardware/launch/hardware.launch.py'

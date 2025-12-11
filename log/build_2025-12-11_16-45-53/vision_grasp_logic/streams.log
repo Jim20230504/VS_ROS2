@@ -1,0 +1,20 @@
+[0.818s] Invoking command in '/home/jim/vision_grasp_project/build/vision_grasp_logic': PYTHONPATH=/home/jim/vision_grasp_project/build/vision_grasp_logic/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jim/vision_grasp_project/install/vision_grasp_logic/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/jim/vision_grasp_project/build/vision_grasp_logic/build --no-deps symlink_data --force
+[0.996s] running develop
+[1.119s] running egg_info
+[1.119s] writing vision_grasp_logic.egg-info/PKG-INFO
+[1.120s] writing dependency_links to vision_grasp_logic.egg-info/dependency_links.txt
+[1.120s] writing entry points to vision_grasp_logic.egg-info/entry_points.txt
+[1.120s] writing requirements to vision_grasp_logic.egg-info/requires.txt
+[1.120s] writing top-level names to vision_grasp_logic.egg-info/top_level.txt
+[1.121s] reading manifest file 'vision_grasp_logic.egg-info/SOURCES.txt'
+[1.121s] writing manifest file 'vision_grasp_logic.egg-info/SOURCES.txt'
+[1.122s] running build_ext
+[1.122s] Creating /home/jim/vision_grasp_project/install/vision_grasp_logic/lib/python3.10/site-packages/vision-grasp-logic.egg-link (link to .)
+[1.123s] Installing main_tree script to /home/jim/vision_grasp_project/install/vision_grasp_logic/lib/vision_grasp_logic
+[1.123s] 
+[1.123s] Installed /home/jim/vision_grasp_project/build/vision_grasp_logic
+[1.123s] running symlink_data
+[1.123s] symbolically linking /home/jim/vision_grasp_project/build/vision_grasp_logic/resource/vision_grasp_logic -> /home/jim/vision_grasp_project/install/vision_grasp_logic/share/ament_index/resource_index/packages
+[1.123s] symbolically linking /home/jim/vision_grasp_project/build/vision_grasp_logic/package.xml -> /home/jim/vision_grasp_project/install/vision_grasp_logic/share/vision_grasp_logic
+[1.124s] creating /home/jim/vision_grasp_project/install/vision_grasp_logic/share/vision_grasp_logic/launch
+[1.124s] error: [Errno 2] No such file or directory: '/home/jim/vision_grasp_project/install/vision_grasp_logic/share/vision_grasp_logic/launch/logic.launch.py'

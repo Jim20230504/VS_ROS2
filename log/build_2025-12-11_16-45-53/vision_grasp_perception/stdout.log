@@ -1,0 +1,18 @@
+running develop
+running egg_info
+writing vision_grasp_perception.egg-info/PKG-INFO
+writing dependency_links to vision_grasp_perception.egg-info/dependency_links.txt
+writing entry points to vision_grasp_perception.egg-info/entry_points.txt
+writing requirements to vision_grasp_perception.egg-info/requires.txt
+writing top-level names to vision_grasp_perception.egg-info/top_level.txt
+reading manifest file 'vision_grasp_perception.egg-info/SOURCES.txt'
+writing manifest file 'vision_grasp_perception.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/jim/vision_grasp_project/install/vision_grasp_perception/lib/python3.10/site-packages/vision-grasp-perception.egg-link (link to .)
+Installing cct_service_node script to /home/jim/vision_grasp_project/install/vision_grasp_perception/lib/vision_grasp_perception
+
+Installed /home/jim/vision_grasp_project/build/vision_grasp_perception
+running symlink_data
+symbolically linking /home/jim/vision_grasp_project/build/vision_grasp_perception/resource/vision_grasp_perception -> /home/jim/vision_grasp_project/install/vision_grasp_perception/share/ament_index/resource_index/packages
+symbolically linking /home/jim/vision_grasp_project/build/vision_grasp_perception/package.xml -> /home/jim/vision_grasp_project/install/vision_grasp_perception/share/vision_grasp_perception
+creating /home/jim/vision_grasp_project/install/vision_grasp_perception/share/vision_grasp_perception/launch

@@ -1,0 +1,19 @@
+running develop
+running egg_info
+writing vision_grasp_logic.egg-info/PKG-INFO
+writing dependency_links to vision_grasp_logic.egg-info/dependency_links.txt
+writing entry points to vision_grasp_logic.egg-info/entry_points.txt
+writing requirements to vision_grasp_logic.egg-info/requires.txt
+writing top-level names to vision_grasp_logic.egg-info/top_level.txt
+reading manifest file 'vision_grasp_logic.egg-info/SOURCES.txt'
+writing manifest file 'vision_grasp_logic.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/jim/vision_grasp_project/install/vision_grasp_logic/lib/python3.10/site-packages/vision-grasp-logic.egg-link (link to .)
+Installing main_tree script to /home/jim/vision_grasp_project/install/vision_grasp_logic/lib/vision_grasp_logic
+
+Installed /home/jim/vision_grasp_project/build/vision_grasp_logic
+running symlink_data
+symbolically linking /home/jim/vision_grasp_project/build/vision_grasp_logic/resource/vision_grasp_logic -> /home/jim/vision_grasp_project/install/vision_grasp_logic/share/ament_index/resource_index/packages
+symbolically linking /home/jim/vision_grasp_project/build/vision_grasp_logic/package.xml -> /home/jim/vision_grasp_project/install/vision_grasp_logic/share/vision_grasp_logic
+creating /home/jim/vision_grasp_project/install/vision_grasp_logic/share/vision_grasp_logic/launch
+error: [Errno 2] No such file or directory: '/home/jim/vision_grasp_project/install/vision_grasp_logic/share/vision_grasp_logic/launch/logic.launch.py'
